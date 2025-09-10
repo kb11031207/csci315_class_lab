@@ -1,0 +1,6 @@
+@csci315_class_proj_HostAddress = http://localhost:5012
+
+GET {{csci315_class_proj_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
